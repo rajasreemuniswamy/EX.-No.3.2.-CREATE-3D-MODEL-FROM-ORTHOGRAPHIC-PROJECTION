@@ -15,7 +15,7 @@ To create a 3D model from given orthographic projection.
 
 2. Select the Circle tool from the Create menu and draw a circle with its centre coinciding with the origin. Use the Sketch Dimension tool to specify the required diameter of Ø220 mm (R110 mm). Ensure that the circle is properly aligned with the origin.
 
-<img width="637" height="340" alt="Screenshot 2026-11-12 123047" src="https://github.com/user-attachments/assets/8bd26d1e-ab7b-47e0-954a-053b46a6b164" />
+<img width="537" height="370" alt="Screenshot 2026-11-12 123047" src="https://github.com/user-attachments/assets/8bd26d1e-ab7b-47e0-954a-053b46a6b164" />
 
 
 3. Next, select the Rectangle tool from the Create menu and draw a rectangle at the centre of the circle. Adjust its position according to the given orthographic drawing. Apply the required dimensions of 120 mm width and 60 mm opening height using the Sketch Dimension tool.
@@ -33,7 +33,7 @@ To create a 3D model from given orthographic projection.
 
 7. Now, select the top face of the extruded model and choose Create Sketch. This opens a new sketching plane on the selected surface. Select the Circle tool and draw a circle at the centre of the face according to the given dimensions.
 
-<img width="636" height="211" alt="Screenshot 2026-11-12 124725" src="https://github.com/user-attachments/assets/2c761139-d8c2-4a41-9662-56b5f50520fc" />
+<img width="536" height="251" alt="Screenshot 2026-11-12 124725" src="https://github.com/user-attachments/assets/2c761139-d8c2-4a41-9662-56b5f50520fc" />
 
 
 8. Apply a diameter of 20 mm (Ø20 mm) using the Sketch Dimension tool, as specified in the orthographic drawing. Make sure that the circle is positioned correctly on the selected face. Click Finish Sketch to complete the circular profile.
@@ -59,7 +59,7 @@ To create a 3D model from given orthographic projection.
 15. Select the Mirror option from the Create menu and choose Bodies as the mirror type. Select the rounded end body that needs to be duplicated and choose the YZ plane as the mirror plane. Set the operation to New Body and click OK to create the mirrored portion on the opposite side.
 
 16. After completing all the modelling operations, inspect the entire model from different viewing angles, including front, top, side and isometric views. Verify the holes, rounded portions, dimensions and overall shape with the given orthographic projection. Make any necessary corrections if required.
-<img width="603" height="380" alt="Screenshot 2026-11-30 214206" src="https://github.com/user-attachments/assets/8fef9b10-39c0-4812-8b3d-8e8e7dafd67b" />
+<img width="430" height="190" alt="Screenshot 2026-11-30 214206" src="https://github.com/user-attachments/assets/8fef9b10-39c0-4812-8b3d-8e8e7dafd67b" />
 
 17. Finally, click the Save option available in Autodesk Fusion 360 and enter the file name as EXP 3.2. Select the required project location where the model needs to be stored. Click Save to successfully save the completed 3D model for future reference.
 
@@ -69,10 +69,12 @@ To create a 3D model from given orthographic projection.
 ## RESULT:
 
 <img width="490" height="306" alt="Screenshot 2026-12-06 114747" src="https://github.com/user-attachments/assets/f9e49108-c1fe-4cca-821d-b34539aa2875" />
+
+
 ## OUTPUT:
 
 
-<img width="1018" height="728" alt="Screenshot 2026-11-03 135151" src="https://github.com/user-attachments/assets/137ed821-5e3d-4566-a029-69b4e5f96de5" />
+<img width="418" height="358" alt="Screenshot 2026-11-03 135151" src="https://github.com/user-attachments/assets/137ed821-5e3d-4566-a029-69b4e5f96de5" />
 
 Thus, 3D model is created from orthographic projection.
 
