@@ -68,7 +68,7 @@ To create a 3D model from given orthographic projection.
 
 ## RESULT:
 
-<img width="490" height="306" alt="Screenshot 2026-12-06 114747" src="https://github.com/user-attachments/assets/f9e49108-c1fe-4cca-821d-b34539aa2875" />
+<img width="578" height="363" alt="Screenshot 2026-12-06 132133" src="https://github.com/user-attachments/assets/f26a6042-c78c-4ee4-a7fe-843168cc16d8" />
 
 
 ## OUTPUT:
