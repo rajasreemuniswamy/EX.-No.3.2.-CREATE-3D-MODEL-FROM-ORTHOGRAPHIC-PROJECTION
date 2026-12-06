@@ -1,5 +1,5 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:3.11.26
 ## AIM:
 To create a 3D model from given orthographic projection.
 
@@ -10,40 +10,72 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+1. First, open Autodesk Fusion 360 and create a new design by selecting the New Design option. Click on Create Sketch and choose the XY plane (front view) as the sketch plane. This provides a suitable working surface for creating the initial 2D profile.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Select the Circle tool from the Create menu and draw a circle with its centre coinciding with the origin. Use the Sketch Dimension tool to specify the required diameter of Ø220 mm (R110 mm). Ensure that the circle is properly aligned with the origin.
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+<img width="637" height="340" alt="Screenshot 2026-11-12 123047" src="https://github.com/user-attachments/assets/8bd26d1e-ab7b-47e0-954a-053b46a6b164" />
 
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+3. Next, select the Rectangle tool from the Create menu and draw a rectangle at the centre of the circle. Adjust its position according to the given orthographic drawing. Apply the required dimensions of 120 mm width and 60 mm opening height using the Sketch Dimension tool.
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+4. Select the Trim tool from the Modify menu and carefully remove the unwanted portions of the circle and rectangle. Retain only the required curved outer profile and inner rectangular opening. This helps to obtain the correct arch-shaped cross-section as shown in the drawing.
+
+
+<img width="206" height="263" alt="Screenshot 2026-11-04 110317" src="https://github.com/user-attachments/assets/1a91af68-ebe2-4d4b-b721-f8692d8b418c" />
+
+5. After completing the sketch, click Finish Sketch to exit the sketching environment. Change to the Solid workspace to access the 3D modelling tools. Check whether the profile is properly closed before proceeding to the next operation.
+
+
+6. Select the Extrude option from the Solid workspace and click on the required arch-shaped profile. Set the extrusion direction to Symmetric and enter a distance of 150 mm. Choose New Body as the operation and click OK to convert the 2D sketch into a 3D solid model.
+
+7. Now, select the top face of the extruded model and choose Create Sketch. This opens a new sketching plane on the selected surface. Select the Circle tool and draw a circle at the centre of the face according to the given dimensions.
+
+<img width="636" height="211" alt="Screenshot 2026-11-12 124725" src="https://github.com/user-attachments/assets/2c761139-d8c2-4a41-9662-56b5f50520fc" />
+
+
+8. Apply a diameter of 20 mm (Ø20 mm) using the Sketch Dimension tool, as specified in the orthographic drawing. Make sure that the circle is positioned correctly on the selected face. Click Finish Sketch to complete the circular profile.
+
+
+9. Select the circular profile and choose the Extrude option from the Solid workspace. Change the operation from New Body to Cut and enter a distance of 150 mm. Click OK to remove the selected material completely through the model and create the required central hole.
+
+
+10. Create a new sketch for the rounded end portion by selecting the appropriate face or plane. Use the Circle tool to draw the outer profile with a radius of 60 mm (R60 mm). Similarly, create the inner hole with a diameter of 40 mm (Ø40 mm) to obtain the required ring-shaped profile.
+11. Position the newly created profile according to the given top view of the orthographic drawing. Maintain a spacing of 150 mm from the central hole and ensure that the distance between the two end-hole centres is 300 mm. Apply the required dimensions to maintain accurate positioning.
+
+<img width="370" height="192" alt="Screenshot 2026-11-04 111852" src="https://github.com/user-attachments/assets/6ca622a2-a745-43bf-8713-b15018c64111" />
+
+12. After completing the sketch, click Finish Sketch and select the required profile. Choose the Extrude option and enter a distance of 40 mm, as shown in the tutorial. Set the operation to New Body and click OK to create the rounded end portion with the required thickness.
+
+13. Select the Offset Face option from the Modify menu and choose the required face of the model. Enter an offset distance of 5 mm and check the direction of the offset. Click OK to apply the modification and obtain the required surface adjustment.
+
+<img width="412" height="237" alt="Screenshot 2026-11-04 110540" src="https://github.com/user-attachments/assets/0be0eca6-df17-4a10-a4c9-5e2f542006af" />
+
+14. Next, select the Press Pull option from the Modify menu and click on the required face. Adjust the selected face using the necessary offset value to achieve the required shape. Check the modified surface to ensure that it matches the given model.
+
+
+15. Select the Mirror option from the Create menu and choose Bodies as the mirror type. Select the rounded end body that needs to be duplicated and choose the YZ plane as the mirror plane. Set the operation to New Body and click OK to create the mirrored portion on the opposite side.
+
+16. After completing all the modelling operations, inspect the entire model from different viewing angles, including front, top, side and isometric views. Verify the holes, rounded portions, dimensions and overall shape with the given orthographic projection. Make any necessary corrections if required.
+![Uploading Screenshot 2026-11-30 214206.png…]()
+
+17. Finally, click the Save option available in Autodesk Fusion 360 and enter the file name as EXP 3.2. Select the required project location where the model needs to be stored. Click Save to successfully save the completed 3D model for future reference.
+
+![Uploading Screenshot 2026-11-30 183129.png…]()
+
+
+## RESULT:
+
+![Uploading Screenshot 2026-12-06 114747.png…]()
+
+
 
 ## OUTPUT:
 
-## RESULT:
+![Uploading Screenshot 2026-11-03 135151.png…]()
+
 Thus, 3D model is created from orthographic projection.
 
 
