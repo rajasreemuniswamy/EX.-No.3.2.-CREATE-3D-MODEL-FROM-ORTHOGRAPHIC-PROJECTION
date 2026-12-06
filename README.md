@@ -59,22 +59,20 @@ To create a 3D model from given orthographic projection.
 15. Select the Mirror option from the Create menu and choose Bodies as the mirror type. Select the rounded end body that needs to be duplicated and choose the YZ plane as the mirror plane. Set the operation to New Body and click OK to create the mirrored portion on the opposite side.
 
 16. After completing all the modelling operations, inspect the entire model from different viewing angles, including front, top, side and isometric views. Verify the holes, rounded portions, dimensions and overall shape with the given orthographic projection. Make any necessary corrections if required.
-![Uploading Screenshot 2026-11-30 214206.png…]()
+<img width="603" height="380" alt="Screenshot 2026-11-30 214206" src="https://github.com/user-attachments/assets/8fef9b10-39c0-4812-8b3d-8e8e7dafd67b" />
 
 17. Finally, click the Save option available in Autodesk Fusion 360 and enter the file name as EXP 3.2. Select the required project location where the model needs to be stored. Click Save to successfully save the completed 3D model for future reference.
 
-![Uploading Screenshot 2026-11-30 183129.png…]()
+<img width="372" height="211" alt="Screenshot 2026-11-30 183129" src="https://github.com/user-attachments/assets/15679986-816f-4281-bc60-07366fc05dda" />
 
 
 ## RESULT:
 
-![Uploading Screenshot 2026-12-06 114747.png…]()
-
-
-
+<img width="490" height="306" alt="Screenshot 2026-12-06 114747" src="https://github.com/user-attachments/assets/f9e49108-c1fe-4cca-821d-b34539aa2875" />
 ## OUTPUT:
 
-![Uploading Screenshot 2026-11-03 135151.png…]()
+
+<img width="1018" height="728" alt="Screenshot 2026-11-03 135151" src="https://github.com/user-attachments/assets/137ed821-5e3d-4566-a029-69b4e5f96de5" />
 
 Thus, 3D model is created from orthographic projection.
 
